@@ -45,7 +45,7 @@ public sealed class BulletImpact : MonoBehaviour
 
 Trauma is clamped to 1 and decays every frame at `decayPerSecond`. Offsets are applied in
 local space after `Update`, and the original local pose is put back once trauma reaches 0.
-`Reset()` clears trauma immediately.
+`Clear()` stops the shake immediately.
 
 ### Controls (demo scene)
 
